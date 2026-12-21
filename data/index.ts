@@ -1,3 +1,5 @@
+import { img } from "framer-motion/client";
+
 export const navItems = [
   { name: "About", link: "#about" },
   { name: "Projects", link: "#projects" },
@@ -75,23 +77,23 @@ export const projects = [
     des: "Built a real-time AI chatbot with conversation memory and streaming responses using Groq's Llama 3 API. Features include animated UI, dynamic placeholders, and context-aware dialogue.🚀",
     img: "/Screenshot 2026-05-03 211724.png",
     iconLists: ["/next.svg", "/tail.svg", "/javascript.svg", ],
-    link: "https://github.com/Wajeeha85/Typing-Game",
+    link: "https://synapse-chi-sooty.vercel.app/",
   },
   {
     id: 2,
-    title: "ChattApp",
-    des: "Built a real-time chat app using Next.js, TailwindCSS,TypeScript and Firebase with auth, messaging, and live online status features.",
-    img: " /Screenshot 2026-05-02 163901.png",
-    iconLists: ["/next.svg", "/firebase.svg", "/tail.svg",],
-    link: "https://github.com/Wajeeha85/Chattapp/tree/maste ",
+    title: "Fitness App",
+    des: "Built a fitness app in React with REST API integration, dynamic UI components, and full responsive design across screen sizes.Implemented state management to handle user interactions and workout data across multiple views.",
+    img: " /Screenshot 2026-12-21 183522.png",
+    iconLists: ["/next.svg", "/javascript.svg", "/tail.svg",],
+    link: "https://fitnessapp-sigma-tan.vercel.app/#exercises ",
   },
   {
     id: 3,
-    title: "Cake Gallery App",
-    des: "Responsive app using Next.js, TypeScript, Tailwind, and Aeternity UI. Displays cakes from an API with hover animations via Framer Motion.",
-    img: "/Screenshot 2025-03-05 082005.png",
+    title: "ChattApp",
+    des: "Developed a real time chat app with Next.js, TypeScript, Tailwind CSS, and Firebase, supporting authentication, live messaging, and real time online status tracking.Structured Firebase data models to support instant message sync with minimal latency.",
+    img: "/Screenshot 2026-05-02 163901.png",
     iconLists: ["/next.svg", "/tail.svg", "/ts.svg", ],
-    link: "https://github.com/Wajeeha85/Cake-App",
+    link: "https://github.com/Wajeeha85/Chattapp/tree/master",
   },
   {
     id: 4,
